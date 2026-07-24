@@ -15,7 +15,7 @@
 
 At **17**, I thought computers were only for watching movies.
 
-Today I build enterprise **Odoo ERP** solutions — custom modules, REST API integrations, migrations, and business automation — across a multi-company Odoo 18 instance. My current focus is combining **ERP with AI** to build smarter, self-serve business systems.
+Today I build enterprise **Odoo ERP** solutions — custom modules, REST API integrations, migrations, and business automation. My current focus is combining **ERP with AI** to build smarter, self-serve business systems.
 
 - 🔭 Senior Odoo Developer & ERP Technical Consultant, currently leading module delivery and client demos at GTechSources
 - 🧠 Learning Agentic AI — LangGraph, CrewAI, Pydantic AI & MCP
@@ -72,13 +72,12 @@ GTechSources
 AI-Powered ERP Solutions
 ```
 
-## ⭐ Featured Projects
+## ⭐ Featured Projects At GtechSources
 
 - **Twilio Voice Integration for CRM** — Full browser-based calling inside Odoo CRM: one-click outbound calls, inbound routing to reps' browsers, call recording/transcription, and automatic chatter logging.
 - **Advanced User Activity & Session Audit** — Custom Odoo 18 module for session tracking, CRUD audit logs, one-click force logout, and an OWL status widget for live session visibility.
 - **Multi-Company Email Infrastructure** — Company-wise SMTP/IMAP setup with SPF/DKIM/DMARC and alias-based routing across a nine-company Odoo 18 instance.
 - **Email Tracking Module** *(new)* — Odoo module for tracking outbound email delivery and engagement, surfaced directly on CRM/Sales records.
-- **DVM Central Data Import** — Structured import of client customer records into Odoo 18, including handling of non-standard fields.
 - **AI-Powered Odoo Assistant** *(in progress)* — Exploring LangGraph/CrewAI-based agents on top of Odoo for smarter workflow automation.
 
 ## 📊 GitHub Analytics
